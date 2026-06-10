@@ -1,0 +1,8 @@
+interface:
+  display_name: "Finish"
+  short_description: "Close out a project phase by syncing docs, planning files, and memory."
+  brand_color: "#2563EB"
+  default_prompt: "Use $finish to run the end-of-session closeout workflow."
+
+policy:
+  allow_implicit_invocation: true
